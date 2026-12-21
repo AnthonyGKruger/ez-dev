@@ -53,7 +53,7 @@ export const WorkPreview = () => {
       </div>
 
       <GroupHeading title={labels.products} className="mt-8 mb-4 md:mt-12 md:mb-5" />
-      <ul className="grid gap-5 md:grid-cols-2 md:gap-6" data-reveal-stagger>
+      <ul className="grid gap-5 md:grid-cols-2 md:gap-6 xl:grid-cols-3" data-reveal-stagger>
         {products.map((p) => (
           <li key={p.id}>
             <ProductCard project={p} labels={labels} />
