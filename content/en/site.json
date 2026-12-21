@@ -6,7 +6,7 @@
     "paragraphs": [
       "I'm Anthony Kruger, a software engineer and the founder of EZdev Solutions, which I run alongside my full-time engineering role.",
       "My career began in retail, where I led a team and exceeded sales targets as a Branch Manager. Along the way I discovered a passion for web development, which led me to a BSc in Information Technology, completed in 2021.",
-      "Through EZdev I own and run Votera and Chilli Collective, and take on a small number of client projects."
+      "Through EZdev I own and run Votera, Chilli Collective and EZpractice, and take on a small number of client projects."
     ],
     "ctaChat": "Let's Chat",
     "ctaWork": "SEE OUR WORK",
@@ -100,7 +100,7 @@
           "label": "Years experience"
         },
         {
-          "value": "2",
+          "value": "3",
           "label": "Our own products"
         }
       ],
@@ -130,7 +130,7 @@
           "slug": "saas",
           "title": "SaaS platforms",
           "body": "Multi-tenant web apps, dashboards and billing, from MVP to production.",
-          "proof": "In practice: Votera"
+          "proof": "In practice: Votera, EZpractice"
         },
         {
           "slug": "e-commerce",
@@ -166,7 +166,7 @@
       "points": [
         {
           "title": "Our own products",
-          "body": "Votera and Chilli Collective are ours, so we feel every slow page and failed payment ourselves."
+          "body": "Votera, Chilli Collective and EZpractice are ours, so we feel every slow page and failed payment ourselves."
         },
         {
           "title": "Small by design",

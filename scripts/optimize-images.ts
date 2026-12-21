@@ -12,7 +12,7 @@ import sharp from "sharp";
 const MEDIA = path.resolve(import.meta.dirname, "../public/media");
 const WIDTHS = [640, 1024, 1600];
 // Screenshots only; logos and the share image stay as they are.
-const SOURCES = ["votera", "chili-collective", "digital-stream", "mumbi"];
+const SOURCES = ["votera", "chili-collective", "ezpractice", "digital-stream", "mumbi"];
 
 const files = new Set(await readdir(MEDIA));
 for (const name of SOURCES) {

@@ -1,7 +1,7 @@
 {
   "eyebrow": "Work",
   "heading": "Our work",
-  "intro": "Two products we own and operate, and the sites we build for clients.",
+  "intro": "Three products we own and operate, and the sites we build for clients.",
   "projects": [
     {
       "id": "p4",
@@ -24,6 +24,19 @@
       "description": "Our own small-batch hot-sauce brand. We built and run the storefront, payments and order flow.",
       "link": "https://chilli-collective.com",
       "image": "/media/chili-collective.png",
+      "metric": {
+        "value": "",
+        "label": ""
+      }
+    },
+    {
+      "id": "p6",
+      "kind": "product",
+      "title": "EZpractice",
+      "category": "SaaS",
+      "description": "Practice management for South African accounting practices: bank statements to reviewed entries, SARS and CIPC deadlines, trust registers and staff leave in one place. Built and run by EZdev, now opening to a few firms.",
+      "link": "https://ezpractice.co.za",
+      "image": "/media/ezpractice.png",
       "metric": {
         "value": "",
         "label": ""

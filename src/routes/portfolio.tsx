@@ -34,7 +34,9 @@ const Portfolio = () => (
               {String(group.items.length).padStart(2, "0")}
             </span>
           </div>
-          <ul className="grid gap-5 md:grid-cols-2 md:gap-6">
+          <ul
+            className={`grid gap-5 md:grid-cols-2 md:gap-6 ${group.key === "products" ? "xl:grid-cols-3" : ""}`}
+          >
             {group.items.map((p) => (
               <li key={p.id}>
                 {p.kind === "product" ? (

@@ -15,6 +15,7 @@ const siteLinks = [
 const products = [
   { label: "Votera", href: "https://votera.co.za" },
   { label: "Chilli Collective", href: "https://chilli-collective.com" },
+  { label: "EZpractice", href: "https://ezpractice.co.za" },
 ];
 
 const linkClass =
